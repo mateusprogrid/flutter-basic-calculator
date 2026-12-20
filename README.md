@@ -73,7 +73,7 @@ Make sure Flutter is installed and configured on your machine.
 Clone the repository:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/flutter-basic-calculator.git
+git clone https://github.com/mateusprogrid/flutter-basic-calculator.git
 ```
 
 Enter the project directory:
